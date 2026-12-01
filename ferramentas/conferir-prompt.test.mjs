@@ -39,11 +39,13 @@ test('barra referência sem "não reproduzir"', () => {
   assert.deepEqual(conferir(BOM + '\nA second attached reference ad: use it only as layout and style inspiration, do not reproduce it.').bloqueios, []);
 });
 
-test('barra mais de 4 peças, telefone, travessão e nome proibido', () => {
+test('barra mais de 4 peças, telefone, travessão, emoji e nome proibido', () => {
   const lote = Array.from({ length: 5 }, (_, i) => `=== PEÇA ${i + 1} · teste ===`).join('\n');
   assert.ok(conferir(BOM + '\n' + lote).bloqueios.some((b) => b.includes('teto é 4')));
   assert.ok(conferir(BOM + '\nCTA "LIGUE (11) 98765-4321"').bloqueios.some((b) => b.includes('telefone')));
   assert.ok(conferir(BOM + '\nheadline "QUENTE — SEMPRE"').bloqueios.some((b) => b.includes('travessão')));
+  assert.ok(conferir(BOM + '\nheadline "EQUIPE CAMPEÃ 🏆"').bloqueios.some((b) => b.includes('emoji')));
+  assert.ok(!conferir(BOM + '\nheadline "EQUIPE CAMPEÃ"').bloqueios.some((b) => b.includes('emoji')));
   assert.ok(conferir(BOM + '\nlike Burger Rival does', { proibir: ['Burger Rival'] }).bloqueios.some((b) => b.includes('Burger Rival')));
 });
 

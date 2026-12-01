@@ -9,7 +9,7 @@ description: Conferência final de uma peça estática gerada (anúncio, post, c
 2. Abra a imagem e passe as 4 lentes, item a item. Avalie como quem rola o feed, depois como anunciante, nunca como
    designer.
 3. A Lente 4 é letra por letra: cada palavra contra a copy aprovada, cada acento, cada dígito, a logo pixel a pixel
-   (variante, escala, texto da logo, nada atrás dela).
+   (variante, escala, texto da logo, nada atrás dela). Emoji no texto da peça (arte, vídeo, página) reprova sempre.
 4. As 5 perguntas finais: pararia o dedo? sei o que se vende em 1 segundo? a headline vende sozinha sem rebaixar?
    conferi tudo letra por letra? um profissional do ramo riria?
 5. Devolva **aprovada** ou **volta**, com o item exato que reprovou e a correção (no prompt ou na peça). Ajuste só

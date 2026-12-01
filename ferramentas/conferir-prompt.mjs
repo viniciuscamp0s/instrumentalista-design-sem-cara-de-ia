@@ -12,7 +12,7 @@
 //   - logo citada sem a instrução de usar o arquivo exatamente como está
 //   - referência anexada sem a instrução de não reproduzir
 //   - mais de 4 peças no mesmo bloco
-//   - telefone ou travessão dentro do texto da arte (entre aspas)
+//   - telefone, travessão ou emoji dentro do texto da arte (entre aspas)
 //   - nome proibido (--proibir), para pegar contaminação da marca da referência
 // AVISA (não bloqueia): sem texto entre aspas, sem cor em hex, sem respiro em %, branco sem #FFFFFF,
 //   duas proporções no mesmo prompt, lista longa de negativos, [PREENCHER] por preencher, "panel/card" em tira.
@@ -57,6 +57,7 @@ export function conferir(texto, { proibir = [] } = {}) {
     if (/\(?\d{2}\)?[\s.-]?9?\d{4}[\s.-]?\d{4}/.test(c) || /\+\d{2}\s?\d{2}/.test(c))
       bloqueios.push(`telefone no texto da arte: "${c}". O contato vive no botão do anúncio; use CTA genérico.`);
     if (/[—–]/.test(c)) bloqueios.push(`travessão no texto da arte: "${c}". Use ponto ou vírgula.`);
+    if (/\p{Extended_Pictographic}/u.test(c)) bloqueios.push(`emoji no texto da arte: "${c}". Emoji é marca de texto feito por IA; destaque com tipografia, cor, ícone desenhado ou forma.`);
   }
 
   // contaminação cruzada

@@ -142,6 +142,14 @@ O entregável da IA é o prompt. Se a imagem for gerada (por você ou, a seu ped
 mostrada e aprovada, antes de qualquer outra. Custo de uma prova reprovada é uma peça; custo de um lote reprovado é
 o lote inteiro mais a confiança.
 
+### 🔴 Sem emoji em arte nem em site, nunca
+
+Texto de criativo, post, carrossel, vídeo, landing page e tela de sistema não leva emoji (🏆, 🚀, ✅, ✨...): emoji é a
+marca de texto feito por IA sem cuidado, e a peça perde valor percebido na hora. Destaque se faz com tipografia, cor,
+ícone desenhado (SVG) ou forma. Mensagem de WhatsApp e legenda de post seguem a régua própria delas. O
+`conferir-prompt.mjs` barra emoji dentro do texto da arte. *Erro real: um anúncio de vaga saiu com "Faça parte dessa
+equipe campeã de vendas 🏆", e o dono da marca reprovou: emoji em arte é cara de IA.*
+
 ### 🔴 Menos poluição visual, sempre
 
 Uma imagem limpa, uma ideia por peça, o mínimo de texto que carrega a mensagem, nada de enfeite disputando o olhar.

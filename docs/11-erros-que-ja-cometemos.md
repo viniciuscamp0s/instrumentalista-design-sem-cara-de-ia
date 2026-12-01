@@ -40,6 +40,7 @@
 | Fonte desenhada pelo gerador, impossível de reproduzir no ajuste | Achar a fonte mais próxima em arquivo, ajustar métrica e **registrar qual foi** |
 | Palavra "logo" dentro de uma frase da arte virou pedido de logotipo | **Texto a exibir entre aspas; instrução técnica fora delas** |
 | Travessão na arte | **Ponto ou vírgula.** Travessão é marca de texto de IA |
+| "Equipe campeã de vendas 🏆" num anúncio | **Sem emoji em arte nem em site.** Destaque é tipografia, cor, ícone desenhado ou forma |
 | "Não é X, é Y" como gancho, repetido | **Antítese vazia é muleta.** Cena concreta, dado, pergunta genuína |
 | Palavra que rebaixa o produto ("qualquer um dos nossos...") | **Afirmação de valor**, nunca construção de commodity |
 
@@ -58,6 +59,8 @@
 | Retângulo fixo pintado para a logo comeu letras do título | **Medir a área livre** antes de compor |
 | Marca errada em todas as peças, culpa atribuída ao código | **Conferir primeiro o arquivo de origem** |
 | Cores chutadas | **Cores lidas da logo real**, nome + hex |
+| Logo recebida em JPEG borrado, passada num vetorizador automático: saiu suja | **Vetorizar fiel ao original:** ícone por máscara de cor, texto em contorno, conferido lado a lado |
+| Primeira arte de marca nova feita sem olhar o que ela já publica | **Pesquisar o estilo antes:** site e os 12 últimos posts; foto real da marca vira insumo |
 
 ## Oferta e preço
 

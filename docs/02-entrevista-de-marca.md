@@ -43,6 +43,25 @@
 - Cada preço tem fonte e validade? Cada rótulo ("à vista", "parcelado", "a partir de") bate com a tabela?
 - A cidade tem cartão-postal **unânime**? A IA pesquisa (nunca decide de memória) e anota na ficha.
 
+## Marca nova: o estilo se pesquisa e a logo se trata, sem ninguém pedir
+
+Antes da primeira arte de uma marca sem material organizado, a IA faz isso sozinha:
+
+1. **O estilo que a marca já usa.** Abrir o site (busca pelo nome + cidade) e a grade do perfil público (um
+   navegador automatizado, como o Playwright, abre perfil público sem login; baixar os 12 últimos posts numa folha de
+   contato). Anotar paleta real, tipo de foto (trabalho próprio, equipe, cenário da região), faixas, ícones e tom.
+   Folha e fotos ficam numa pasta de referências fora do git. **Foto real do trabalho e da equipe da marca vale mais
+   que cena gerada:** vira insumo da arte.
+2. **Logo em baixa definição** (print, imagem comprimida de mensageiro, foto de perfil): otimizar e vetorizar **fiel
+   ao original, nunca redesenhar**. O caminho que funciona:
+   - o ícone se traça por **máscara de cor do próprio original** (OpenCV: limiar por cor, limpeza morfológica, curva
+     suave e quadriláteros exatos nas peças retas), com as cores limpas amostradas do original;
+   - o texto se refaz com a **fonte mais próxima, convertido em contorno** (fontTools), para a logo não depender de
+     fonte instalada;
+   - conferir **lado a lado com o original** e na versão sobre fundo escuro antes de usar;
+   - sai em `marca/`: SVG e PNG transparente (3000 px) na cor original e na versão branca, mais o original recebido.
+   - **Vetorizador automático puro sobre JPEG (vtracer e afins) sai sujo:** serve só de comparação, nunca de entrega.
+
 ## Depois da ficha
 
 A ficha é viva. Cada correção sua que vale só para essa marca entra na seção **"Aprendizados"** dela, com a data e
