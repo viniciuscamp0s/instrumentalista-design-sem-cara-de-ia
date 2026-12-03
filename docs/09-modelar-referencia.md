@@ -35,8 +35,10 @@ linguagem comum.
    - **cena:** manter a da referência ou adaptar ao produto da marca nova (a vitrine de uma loja vira o salão de
      um restaurante, o consultório de uma clínica)?
    - nome ou tema da campanha: liberdade criativa por padrão, propor e seguir.
-5. **Escrever o prompt** pelo motor ([`07`](07-prompt-de-imagem.md)), um por peça da referência (o pack espelha o
-   pack). Com referência anexada, **um prompt por imagem**, e o aviso de que ela é só modelo e não deve ser
+5. **Escrever o prompt** pelo motor ([`07`](07-prompt-de-imagem.md)) e **gerar** com a logo da marca nova anexada
+   (a IA roda o gerador; no modo manual, entrega o prompt). O resultado precisa sair semelhante à referência em
+   estrutura e força visual, com a identidade e os textos da marca nova. Um prompt por peça da referência (o pack
+   espelha o pack). Com referência anexada, **um prompt por imagem**, e o aviso de que ela é só modelo e não deve ser
    reproduzida.
 6. **Conferência final** do motor, com dois itens que mais falham aqui:
    - **contaminação de marca cruzada:** reler o prompt inteiro caçando o nome, as cores e o texto da referência;

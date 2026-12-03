@@ -1,6 +1,6 @@
 ---
 name: direcao-de-arte
-description: Direção de arte de peças estáticas de qualquer segmento (post orgânico, carrossel, anúncio estático) do pedido à peça aprovada. Porta de entrada do método inteiro. Use quando pedirem criativo, arte, post, card, anúncio estático, pack de criativos, conceito visual ou prompt de imagem para uma marca. Entrega a copy nos 4 campos e o prompt pronto para colar no gerador de imagem; nunca gera a imagem sozinha.
+description: Direção de arte de peças estáticas de qualquer segmento (post orgânico, carrossel, anúncio estático) do pedido à peça aprovada. Porta de entrada do método inteiro. Use quando pedirem criativo, arte, post, card, anúncio estático, pack de criativos, conceito visual ou prompt de imagem para uma marca. Entrega a copy nos 4 campos e a arte pronta para aprovar (gerador na assinatura do usuário); só o prompt quando ele vai gerar à mão ou não há gerador.
 ---
 
 # Direção de arte (o método inteiro)
@@ -21,14 +21,20 @@ mensagem: captura o coração dela e a transmite de um jeito impossível de igno
 6. **Copy nos 4 campos** (`docs/06`): rótulo interno, texto na arte, legenda, conceito visual, com o racional do
    ângulo. **Pare e espere o sim da copy** antes de escrever o prompt.
 7. **Prompt** pela skill `prompt-de-imagem`. Uma prova primeiro: um prompt por direção não validada.
-8. **Conferência** pela skill `regua-de-criativo` quando a imagem voltar. Se dá para ignorar, não sai.
+   **Gere você a imagem** se tiver um gerador acionável na assinatura do usuário (sem cobrança de API). Modo manual
+   (entregar o prompt) só se ele avisar neste pedido que vai gerar à mão, ou se não houver gerador: diga isso.
+8. **Conferência** pela skill `regua-de-criativo` na imagem gerada, antes de mostrar. Se dá para ignorar, não sai.
+   Entregue a arte pronta para o sim (página de aprovação com botões, ou no chat com o arquivo aberto), nunca um
+   lembrete para o usuário gerar.
 9. **Lote e formatos** depois do sim da prova (`docs/10`): 1080×1080 e 1080×1920 no anúncio, 1080×1350 no
    carrossel.
 
 ## Nunca
 
 - Inventar preço, prova, prazo ou número. Faltou, pergunte; seguiu sem, `[PREENCHER]` visível.
-- Gerar a imagem por conta própria (API, HTML, script) sem pedido explícito e custo dito antes.
+- Gerar por API paga sem custo dito antes e o sim.
+- Desenhar a logo: é o arquivo oficial, anexado ou composto por código.
+- Trocar o gerador por montagem em HTML ou script sem combinar.
 - Usar a mesma fôrma em 3 ou mais peças do lote.
 - Executar ajuste sem motivo: pergunte o porquê. O motivo vira regra na ficha da marca (ou na régua, se vale para
   qualquer marca). Responda com o princípio aprendido, nunca com "corrigido".

@@ -21,6 +21,6 @@
 | Item | Custo |
 |---|---|
 | O repositório, as skills, as ferramentas | 0 (MIT) |
-| Gerar a imagem colando o prompt na sua assinatura (ChatGPT, Gemini) | o que você já paga |
+| Gerar a imagem na sua assinatura (a IA aciona o gerador, ou você cola o prompt no ChatGPT ou Gemini) | o que você já paga; consome o limite do plano |
 | Gerar por API (automação) | cobrado por imagem pelo fornecedor; diga o custo antes de ligar |
 | Ferramentas locais (`ferramentas/`) | 0 (Node 22+ e, para a logo, Python 3 com Pillow) |

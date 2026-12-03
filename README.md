@@ -5,8 +5,9 @@ estrutura de IA.** Posts, carrosséis e anúncios de **qualquer segmento**, com 
 dias.
 
 Você diz o segmento, a marca e o objetivo. A IA faz a entrevista da marca, pesquisa o que o mercado do segmento já
-valida, dá a cada peça uma direção de arte própria, escreve a copy nos 4 campos e entrega o **prompt de imagem
-pronto** para colar no ChatGPT, no Gemini ou no gerador que você usa. Uma peça de prova antes do lote, e a régua de
+valida, dá a cada peça uma direção de arte própria, escreve a copy nos 4 campos, o prompt de imagem e **gera a arte
+pronta para aprovar** quando tem um gerador acionável na sua assinatura (sem isso, ou se você preferir gerar à mão,
+entrega o prompt para colar no ChatGPT, no Gemini ou no gerador que você usa). Uma peça de prova antes do lote, e a régua de
 criativo como conferência final: **se dá para ignorar, não sai.**
 
 O que você leva:
@@ -58,7 +59,7 @@ objetivo ──> ficha da marca ──> pesquisa do mercado ──> direção de
           lote (variando gênero) ──> formatos finais e entrega
 ```
 
-**A IA cria o prompt, você gera a imagem, o código confere.** IA só onde há julgamento (direção, copy, prompt).
+**A IA dirige e gera, o código confere, você aprova.** IA só onde há julgamento (direção, copy, prompt, imagem).
 Conferir prompt, fazer a versão branca da logo e compor a logo são código: custam zero.
 
 ## Experimente em 1 minuto

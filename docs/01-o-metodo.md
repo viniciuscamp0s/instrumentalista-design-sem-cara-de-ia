@@ -7,13 +7,21 @@
 
 | Quem | Faz | Por quê |
 |---|---|---|
-| **A IA** (Claude, Codex, ChatGPT) | entrevista, pesquisa, direção de arte, copy, **o prompt** | é onde há julgamento |
-| **O gerador de imagem** (ChatGPT/gpt-image, Gemini, outro) | a imagem, a partir do prompt | você gera na sua assinatura, custo zero por peça |
+| **A IA** (Claude, Codex, ChatGPT) | entrevista, pesquisa, direção de arte, copy, o prompt e **a arte pronta** | é onde há julgamento, e a peça não fica parada esperando alguém colar texto |
+| **O gerador de imagem** (ChatGPT/gpt-image, Gemini, outro) | a imagem, a partir do prompt | acionado pela IA, na sua assinatura, sem custo de API por peça |
 | **O código** (`ferramentas/`) | confere o prompt, faz a versão branca da logo, compõe a logo oficial, varre dado privado | o que se repete não deve gastar IA nem depender de memória |
 | **Você** | aprova a copy, aprova a prova, aprova o lote | a autoridade final sobre a marca é sua |
 
-**O produto da IA é o prompt, nunca a imagem.** A IA não monta arte por conta própria (nem em HTML, nem em script,
-nem por API paga) a menos que você peça naquela hora. Se pedir, vale a regra da prova (passo 7).
+**Pedido de criativo termina em arte pronta para aprovar.** Se a IA tem um gerador de imagem que ela mesma aciona
+na sua assinatura (sem cobrança de API), **ela gera sempre**: constrói o prompt pelo motor, roda o gerador, confere a
+peça na régua e a entrega para o seu sim (numa página de aprovação com botões ou no chat, com o arquivo aberto).
+Nunca termina num lembrete para você gerar.
+
+**Modo manual**, só em dois casos: você avisa, naquele pedido, que vai gerar à mão; ou a sua estrutura não tem
+gerador acionável (a IA diz isso). Aí o produto é o prompt, colado no chat.
+
+Nos dois modos: **API paga só com o custo dito antes e o seu sim**, a logo é sempre o arquivo oficial (anexado ou
+composto por código, nunca desenhada) e a IA não troca o gerador por montagem em HTML ou script sem combinar.
 
 ## Os 10 passos
 
@@ -39,8 +47,8 @@ nem por API paga) a menos que você peça naquela hora. Se pedir, vale a regra d
    revisar, imagem não.
 6. **Prompt de imagem.** Prosa técnica em inglês, todo texto da arte em português exato entre aspas, cores com hex,
    respiro em porcentagem, logo intocada ([`07-prompt-de-imagem.md`](07-prompt-de-imagem.md)). Passe pelo
-   `node ferramentas/conferir-prompt.mjs` antes de entregar.
-7. **Uma prova antes do lote.** Uma peça gerada, mostrada e aprovada antes de qualquer outra. Lote produzido antes
+   `node ferramentas/conferir-prompt.mjs` antes de gerar (ou de entregar o prompt, no modo manual).
+7. **Uma prova antes do lote.** Uma peça gerada, conferida na régua, mostrada e aprovada antes de qualquer outra. Lote produzido antes
    da primeira revisão é lote inteiro no lixo. Vale também para prompts: direção não validada sai com **um prompt
    de prova por direção**, não cinco.
 8. **Régua de criativo.** A conferência final: as 4 lentes e as regras de ouro

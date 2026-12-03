@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 · 03/12/2026
+
+- **A IA gera a arte** (`docs/01`, `04`, `07`, `09`, `12`, skills `direcao-de-arte`, `prompt-de-imagem`,
+  `modelar-referencia`): com um gerador acionável na sua assinatura, o pedido termina em arte pronta para aprovar,
+  com uma prova conferida na régua antes do lote. Prompt para colar vira o modo manual (você avisa, ou não há
+  gerador). Travas mantidas: API paga só com custo dito e o seu sim; logo sempre o arquivo oficial.
+- **Erro que virou regra** (`docs/11`): entregar só o prompt deixava a campanha parada esperando alguém gerar.
+- **Fundo limpo em camadas** (`docs/07`): como pedir ao gerador a mesma cena sem painéis, texto nem interface.
+
 ## 1.1.0 · 01/12/2026
 
 - **Sem emoji em arte nem em site** (`docs/04`, `docs/11`, skill `regua-de-criativo`): emoji no texto de criativo,

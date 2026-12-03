@@ -2,7 +2,7 @@
 
 Três marcas fictícias, três segmentos, três objetivos. Cada exemplo vai do pedido ao prompt pronto, com a ficha, a
 pesquisa, a direção de arte, a copy nos 4 campos, o prompt da prova e a conferência. **Nenhuma imagem foi gerada**:
-você gera colando o prompt no seu gerador.
+para ver o resultado, peça à IA para gerar ou cole o prompt no seu gerador.
 
 | Exemplo | Segmento | Objetivo | O que ele ensina |
 |---|---|---|---|

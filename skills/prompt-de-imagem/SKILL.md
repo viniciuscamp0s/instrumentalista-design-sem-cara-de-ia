@@ -1,6 +1,6 @@
 ---
 name: prompt-de-imagem
-description: Escreve o prompt de imagem de uma peça estática (anúncio, post, card de carrossel) para ChatGPT/gpt-image, Gemini ou outro gerador, com texto exato em português, cores em hex, respiro em porcentagem e logo intocada, e confere com o conferir-prompt.mjs. Use quando a copy já está aprovada e falta o prompt, ou quando pedirem para corrigir um prompt que gerou imagem errada.
+description: Escreve o prompt de imagem de uma peça estática (anúncio, post, card de carrossel) para ChatGPT/gpt-image, Gemini ou outro gerador, com texto exato em português, cores em hex, respiro em porcentagem e logo intocada, e confere com o conferir-prompt.mjs. Use quando a copy já está aprovada e falta gerar a arte ou o prompt, ou quando pedirem para corrigir um prompt que gerou imagem errada.
 ---
 
 # Prompt de imagem
@@ -16,6 +16,11 @@ Base: `instrumentalista-design-sem-cara-de-ia/docs/07-prompt-de-imagem.md`.
 4. Uma proporção por prompt; no máximo 4 peças por bloco; com referência, um prompt por imagem.
 5. Nunca "8K", telefone, travessão na arte, marca real de terceiro, número não confirmado.
 6. Rode `node instrumentalista-design-sem-cara-de-ia/ferramentas/conferir-prompt.mjs` no prompt. Bloqueio = corrigir antes de entregar.
-7. Entregue no chat, **primeiro conteúdo da mensagem, num bloco de código único**, e diga quais arquivos anexar.
+7. **Rode o prompt você mesmo** se tiver gerador acionável na assinatura do usuário: anexe os arquivos, gere uma
+   prova, confira pela skill `regua-de-criativo` e entregue a arte para aprovação. Modo manual (ele avisou que vai
+   gerar à mão, ou não há gerador): entregue no chat, **primeiro conteúdo da mensagem, num bloco de código único**, e
+   diga quais arquivos anexar. API paga só com o custo dito antes e o sim.
+   Para refazer só o fundo de uma composição: anexe o original e peça "a mesma cena, mesmo enquadramento, sem
+   painéis, sem texto, sem interface".
 8. O gerador errou a logo mesmo assim? Plano B: gerar com o canto vazio e compor com
    `python instrumentalista-design-sem-cara-de-ia/ferramentas/logo.py compor arte.png marca/logo-branca.png --sombra`.

@@ -138,8 +138,8 @@ qualquer ação, pergunte o que se pode **perder**, não só o que se quer ganha
 
 ### 🔴 Uma prova antes do lote
 
-O entregável da IA é o prompt. Se a imagem for gerada (por você ou, a seu pedido, pela IA): **uma** peça de prova,
-mostrada e aprovada, antes de qualquer outra. Custo de uma prova reprovada é uma peça; custo de um lote reprovado é
+Seja a IA gerando (o padrão, quando ela tem gerador na sua assinatura) ou você colando o prompt (modo manual):
+**uma** peça de prova, conferida nesta régua, mostrada e aprovada, antes de qualquer outra. Custo de uma prova reprovada é uma peça; custo de um lote reprovado é
 o lote inteiro mais a confiança.
 
 ### 🔴 Sem emoji em arte nem em site, nunca

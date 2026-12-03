@@ -8,6 +8,8 @@ Instale a inteligência de design de artes estáticas do repositório https://gi
 neste projeto, seguindo o INSTALAR.md dele à risca:
 1. Clone o repositório numa pasta instrumentalista-design-sem-cara-de-ia/ dentro deste projeto (ou atualize com git pull se já existir).
 2. Confira as ferramentas: node 22+ (obrigatório) e python 3 com Pillow (para a logo; no Windows o comando é py).
+   Confira também se você tem um gerador de imagem que consiga acionar na minha assinatura, sem cobrança de API, e
+   me diga o resultado: com ele você gera as artes; sem ele, entrega o prompt para eu colar.
    Para cada uma que faltar, me diga o comando de instalação do meu sistema e instale com o meu ok.
 3. Instale as nossas skills: copie cada pasta de instrumentalista-design-sem-cara-de-ia/skills/ (menos o README.md) para .claude/skills/
    deste projeto. Se você for o Codex ou outro agente sem pasta de skills, crie um AGENTS.md que aponte para

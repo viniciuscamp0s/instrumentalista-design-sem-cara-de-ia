@@ -99,10 +99,22 @@ olhar atento, e silhueta inteira dentro do quadro com folga (a foto vai ser reco
 | **Gemini** | aceita o mesmo prompt; texto longo na arte tende a sair pior: corte a copy ao mínimo e confira letra por letra |
 | **Outros (Midjourney, Flux, Ideogram...)** | mesmo método; texto na arte varia muito de um para outro. Se o texto sair errado, gere a imagem sem texto e componha o texto por código ou num editor |
 
-Gerar imagem por API cobra por imagem: só com o custo dito antes e o seu sim. O padrão do repositório é colar na
-sua assinatura.
+Gerar imagem por API cobra por imagem: só com o custo dito antes e o seu sim. O padrão do repositório é a sua
+assinatura, sem API.
 
-## Formato de entrega
+## Fundo limpo numa composição em camadas
+
+Quando uma peça ou página precisa do fundo refeito **sem** o texto e os painéis que estão por cima dele, a IA gera
+a camada pelo gerador, anexando o original, com o prompt: "a mesma cena, mesmo enquadramento, sem painéis, sem
+texto, sem interface". Texto e painéis voltam como camada própria. Nunca por API paga sem o seu sim.
+
+## Quem roda o prompt
+
+**A IA, sempre que tiver um gerador que ela aciona na sua assinatura:** anexa os arquivos, roda, confere a imagem na
+régua e entrega a arte para aprovação (uma prova antes do lote). O formato de entrega abaixo vale para o **modo
+manual**: quando você avisa que vai gerar à mão, ou quando não há gerador acionável.
+
+## Formato de entrega (modo manual)
 
 **O prompt vai direto no chat, como primeiro conteúdo da mensagem, num bloco de código único e contínuo.** Nada de
 texto quebrando o bloco. Comentário vem depois. Sempre dizer **quais arquivos anexar** junto.

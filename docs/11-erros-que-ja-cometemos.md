@@ -121,6 +121,7 @@
 | Erro | Regra |
 |---|---|
 | Arte gerada sobre copy não aprovada; a copy caiu e levou a arte | **Copy primeiro**, arte depois do sim |
+| A IA entregava só o prompt e a campanha parava esperando a pessoa gerar; o lembrete não chegava ou não era visto | **A IA gera a arte** (gerador na assinatura) e entrega pronta para aprovar; prompt à mão só quando a pessoa avisa |
 | 10 arquivos produzidos antes de mostrar o primeiro; os 10 no lixo | **Uma prova antes do lote** |
 | O método mudou no meio (de gerador para montagem manual) sem combinar | **Propor a troca e esperar o sim** |
 | Ajuste de uma palavra, imagem regerada e pior, aprovada perdida | **Ajuste de texto muda só o texto.** Backup antes de sobrescrever |
