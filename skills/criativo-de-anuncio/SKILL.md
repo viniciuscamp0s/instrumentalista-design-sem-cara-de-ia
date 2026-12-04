@@ -14,5 +14,11 @@ description: Criativo estático de anúncio pago (Meta, Instagram, Facebook, Goo
 5. **Estrutura do texto:** headline + no máximo 1 chamada + card de preço + CTA. Máximo 4 zonas. Teste do outdoor.
 6. **"Duas versões" sem referência = duas abordagens bem diferentes** (cena, composição, tipografia, luz).
 7. Qualificador de público nominal ("Para quem mora no centro") e região em destaque quando a marca é local.
-8. Formatos: a prova no tamanho gerado; depois do sim, 1080×1080 e 1080×1920 (zona morta de cerca de 250 px no topo
-   e na base). Peça nova sobe em anúncio novo; a que está no ar pausa intacta.
+8. Data comemorativa: a arte é da data, a estrutura (card, fontes, ordem) é da marca. Com card de preço, fundo limpo
+   (escuro, luz e bokeh da data), sem paisagem nem cartão-postal; a região vai no texto.
+9. Pack com preço: prova de **2 peças e só 2** (oferta única e combo), só no quadrado. Provas de várias marcas pedidas
+   juntas vão numa página de aprovação só.
+10. Depois das provas: conferir os últimos valores; restante das peças, só quadradas, todas juntas, para quem aprova;
+    com o sim **e a ordem de subir**, os 1080×1920 (zona morta de cerca de 250 px no topo e na base), conferidos valor
+    a valor e letra a letra contra os quadrados; nada de tamanho intermediário. Campanha nova na mesma estrutura da
+    anterior, salvo aviso de mudança; a que está no ar pausa intacta.

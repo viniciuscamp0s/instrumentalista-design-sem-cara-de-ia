@@ -14,7 +14,7 @@
 | Prompt sem âncora ("pessoas felizes num escritório") virou foto de banco | **Ancorar** em lugar, objeto e ação específicos, ou em foto real |
 | Headline citava um objeto que não aparecia na cena | **Tudo que o texto cita aparece inconfundível no quadro**, e isso se escreve no prompt |
 | Paisagem e casa de alto padrão como protagonistas de um anúncio de produto | **A cena diz o produto em 1 segundo.** Senão vira lead desqualificado que achou que era outro anúncio |
-| Cenário de capital do estado para uma marca do interior | **Cara da cidade real.** Pesquisar o cartão-postal unânime antes de concluir que não existe |
+| Cenário de capital do estado para uma marca do interior | **Cara da cidade real.** Pesquisar o cartão-postal unânime antes de concluir que não existe (em anúncio com card de preço, a região vai no texto e o fundo fica limpo) |
 | Cena com cara de filme estrangeiro para um público local | **Realismo cultural local**: material, fachada, roupa e luz reais |
 | Pedido de "sofisticado" respondido com eclipse, fogo e brasão | **Sofisticação é composição e técnica**, não tema sem relação com o produto |
 | Tema da campanha comunicado só por um selinho no canto | O tema ganha **key visual** (lettering com acabamento de material), não um adesivo |
@@ -23,6 +23,9 @@
 | Evento real divulgado com cena gerada e frase de efeito | **Foto real + informação objetiva** (o quê, para quem, onde, quando, CTA) |
 | Elemento grandioso sem função na mensagem | Todo elemento tem função. **Enfeite sai** |
 | Arte poluída: selo, faixa, ícone e moldura disputando o olhar | **Menos poluição:** uma imagem, uma ideia, o mínimo de texto |
+| Campanha de data nova com o acabamento da anterior e uns enfeites | **A arte é da data, a estrutura é da marca** |
+| Anúncio com card de preço sobre paisagem e cartão-postal ficou poluído | **Fundo limpo** (escuro, luz e bokeh da data); a região vai no texto |
+| Cards fixados de campanha com tarja de máquina de escrever, cada um por si | **Trio de fixados é uma obra só**, na arte da campanha, sem preços, fatiada só ao postar |
 
 ## Texto e tipografia
 
@@ -126,6 +129,8 @@
 | O método mudou no meio (de gerador para montagem manual) sem combinar | **Propor a troca e esperar o sim** |
 | Ajuste de uma palavra, imagem regerada e pior, aprovada perdida | **Ajuste de texto muda só o texto.** Backup antes de sobrescrever |
 | Prova e formato de subida gerados juntos | **Só a prova** até o sim |
+| 8 peças em dois formatos antes de a direção ser aprovada | **Pack com preço: 2 provas** (oferta única e combo), só no quadrado |
+| Provas de várias marcas pedidas juntas, entregues em abas separadas | **Uma página de aprovação só** |
 | Criativo no ar trocado no mesmo anúncio | **Peça nova em anúncio novo**; o antigo pausa intacto |
 | "Conferido" dito sem ter conferido peça a peça | **Conferência declarada é conferência feita** |
 | Ajuste pedido sem motivo, executado às cegas, erro repetido | **Perguntar o porquê;** cada motivo vira regra escrita |

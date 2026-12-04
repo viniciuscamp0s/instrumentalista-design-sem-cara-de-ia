@@ -86,7 +86,7 @@ Na entrega do modo fora da caixa, avisar: "peça original, sem referência".
 - **Key visual de produto:** produto herói iluminado, camadas de profundidade, tipografia monumental.
 - **Cena documental com headline:** foto crível do mundo do público + headline em caixa colorida.
 - **Cartaz tipográfico:** só tipografia forte e uma cor, quando a frase é a ideia.
-- **Tarja de máquina de escrever:** foto em tela cheia + tarja preta com o texto (ver "menos poluição" em [`04`](04-regua-de-criativo.md)).
+- **Tarja de máquina de escrever:** foto em tela cheia + tarja preta com o texto (ver "menos poluição" em [`04`](04-regua-de-criativo.md)). Card avulso; os fixados de uma campanha seguem a arte dela.
 - **Comparação lado a lado:** duas metades, uma variável.
 - **Selo de campanha:** data comercial (liquidação, aniversário, feirão) ganha um lettering com acabamento de
   material como "logo" da campanha. A forma sai da direção de arte; nunca só um selinho no canto.

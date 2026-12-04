@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.0 · 04/12/2026
+
+- **Data comemorativa** (`docs/04`, `docs/11`, skills `criativo-de-anuncio`, `regua-de-criativo`): a arte é da data, a
+  estrutura é da marca; anúncio com card de preço tem fundo limpo e a região vai no texto.
+- **Pack de ofertas com preço** (`docs/01`, `04`, `10`): a prova são 2 peças (oferta única e combo), só no quadrado.
+- **Das provas à campanha** (`docs/04`, `10`): valores conferidos, restante só em quadrado e junto, verticais só com o
+  sim e a ordem de subir, campanha nova na mesma estrutura da anterior.
+- **Provas pedidas juntas** chegam numa página de aprovação só.
+- **Trio de cards fixados é uma obra só** (`docs/04`, `05`, `10`): arte planificada 3240×1440, fatiada ao postar; a
+  tarja de máquina de escrever deixa de servir para fixados de campanha.
+
 ## 1.2.0 · 03/12/2026
 
 - **A IA gera a arte** (`docs/01`, `04`, `07`, `09`, `12`, skills `direcao-de-arte`, `prompt-de-imagem`,

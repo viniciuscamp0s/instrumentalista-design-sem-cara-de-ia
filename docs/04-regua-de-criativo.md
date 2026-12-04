@@ -142,6 +142,28 @@ Seja a IA gerando (o padrão, quando ela tem gerador na sua assinatura) ou você
 **uma** peça de prova, conferida nesta régua, mostrada e aprovada, antes de qualquer outra. Custo de uma prova reprovada é uma peça; custo de um lote reprovado é
 o lote inteiro mais a confiança.
 
+### 🔴 Pack de ofertas com preço: a prova são 2 peças, e só 2
+
+Uma de **oferta única** (um item, um valor) e uma de **várias ofertas** (o combo), só no quadrado e só no tamanho
+gerado. Os outros itens e o vertical só se fazem depois do sim nas provas. Nunca dois formatos de uma arte que ainda
+não foi aprovada. Os formatos oficiais do anúncio são o quadrado (1080×1080) e o vertical (1080×1920), nunca um
+tamanho intermediário (941×1672 e afins). *Erro real: a marca recebeu 8 peças, em quadrado e vertical, antes de
+aprovar a direção.*
+
+### 🔴 Provas aprovadas: o caminho até a campanha
+
+1. **Conferir que os valores são os últimos que a marca informou.**
+2. Fazer o restante das peças e mandar a quem aprova **só as quadradas, todas juntas**.
+3. Só com o sim dessa pessoa **e a ordem de subir de quem comanda a campanha**, fazer o vertical de cada peça,
+   conferido valor a valor e letra a letra contra a quadrada.
+4. Subir a campanha nova **na mesma estrutura da anterior** (conjuntos, público, posicionamentos, mensagem), salvo
+   aviso específico de mudança.
+
+### 🔴 Provas pedidas juntas chegam numa página só
+
+Pediu provas de várias marcas (ou campanhas) de uma vez? Elas chegam **numa única página de aprovação**, mesmo que o
+trabalho tenha sido dividido em etapas ou sessões diferentes: uma etapa junta as peças de todas.
+
 ### 🔴 Sem emoji em arte nem em site, nunca
 
 Texto de criativo, post, carrossel, vídeo, landing page e tela de sistema não leva emoji (🏆, 🚀, ✅, ✨...): emoji é a
@@ -155,7 +177,27 @@ equipe campeã de vendas 🏆", e o dono da marca reprovou: emoji em arte é car
 Uma imagem limpa, uma ideia por peça, o mínimo de texto que carrega a mensagem, nada de enfeite disputando o olhar.
 Selo, faixa, ícone, moldura e letreiro só entram se forem a mensagem. Na dúvida, tira. Um formato que provou isso:
 **foto ocupando o quadro + tarja preta colada no texto, letra de máquina de escrever branca** (rótulo curto com a
-chamada do público, depois a frase), logo pequena embaixo.
+chamada do público, depois a frase), logo pequena embaixo. É um formato de card avulso: **não é o padrão dos cards
+fixados de uma campanha**, que seguem a direção de arte dela (ver o trio de fixados, abaixo). *Erro real: a fonte de
+máquina de escrever voltou reprovada nos fixados de uma campanha de data comemorativa.*
+
+### 🔴 Data comemorativa: a arte é da data, a estrutura é da marca
+
+Natal, Black Friday, Dia das Mães e afins pedem estilo e proposta **da própria data**, com acabamento premium, para
+impressionar até o maior concorrente. "Manter o modelo" ou "manter o estilo dos atuais" é manter a **estrutura**
+(card de preço, hierarquia de fontes, ordem dos blocos), nunca a direção de arte da campanha anterior. *Erro real: um
+Natal feito com o acabamento da Black Friday e alguns enfeites ficou bonito e inadequado, sem cara de Natal.*
+
+**Anúncio de oferta com card de preço tem fundo limpo:** escuro, luz e desfoque (bokeh) da data, sem paisagem nem
+cartão-postal da cidade atrás. A região aparece **no texto** (alfinete de mapa, chamada). O cartão-postal fica para a
+peça sem preço, como os cards fixados. *Erro real: um lote de provas voltou poluído, e o problema maior era o fundo.*
+
+### 🔴 Trio de cards fixados é uma obra só
+
+Pediram 3 cards para fixar no perfil? Eles nascem como **uma única arte planificada** (3240×1440, três quadros 3:4
+lado a lado), sem cortes nem divisões no desenho, e só na hora de postar ela é fatiada em 3, com efeito de imagem
+infinita. O que atravessa o corte (texto, rosto, produto) se planeja para **não cair na linha de corte**. Em campanha,
+o trio segue a proposta de arte do anúncio dela, **sem os preços**, limpo.
 
 ### 🔴 Representação de pessoas
 

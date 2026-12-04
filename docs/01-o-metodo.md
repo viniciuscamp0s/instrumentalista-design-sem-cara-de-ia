@@ -50,7 +50,8 @@ composto por código, nunca desenhada) e a IA não troca o gerador por montagem 
    `node ferramentas/conferir-prompt.mjs` antes de gerar (ou de entregar o prompt, no modo manual).
 7. **Uma prova antes do lote.** Uma peça gerada, conferida na régua, mostrada e aprovada antes de qualquer outra. Lote produzido antes
    da primeira revisão é lote inteiro no lixo. Vale também para prompts: direção não validada sai com **um prompt
-   de prova por direção**, não cinco.
+   de prova por direção**, não cinco. A exceção é o pack de ofertas com preço: **2 provas** (oferta única e combo),
+   só no quadrado.
 8. **Régua de criativo.** A conferência final: as 4 lentes e as regras de ouro
    ([`04-regua-de-criativo.md`](04-regua-de-criativo.md)). **Se dá para ignorar, não sai.**
 9. **Lote.** Depois do sim, o resto do lote, variando gênero e diagramação entre as peças (3 ou mais peças com o

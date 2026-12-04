@@ -7,10 +7,12 @@
 | Anúncio estático (feed) | **1080×1080** | margem de segurança de cerca de 6% |
 | Anúncio estático (Stories e Reels) | **1080×1920** | cerca de 250 px no topo e 250 px na base |
 | Card de carrossel ou post orgânico de feed | **1080×1350** | margem de cerca de 6% |
+| Trio de cards fixados (uma obra, fatiada em 3 ao postar) | **3240×1440** (três de 1080×1440, 3:4) | nada crítico sobre as linhas de corte |
 | Stories orgânico | **1080×1920** | cerca de 250 px no topo e na base |
 | Capa de Reels | **1080×1920** | cerca de 250 px no topo e 350 px na base (a barra de ações ocupa mais) |
 
-Anúncio estático sai em **dois tamanhos: 1080×1080 e 1080×1920**. O 4:5 no anúncio só se você pedir.
+Anúncio estático sai em **dois tamanhos: 1080×1080 e 1080×1920**. O 4:5 no anúncio só se você pedir. Tamanho
+intermediário (941×1672 e afins) não é formato de entrega.
 
 **Não leve a zona morta do Stories para o feed:** o recuo errado rouba altura útil e amontoa os elementos.
 
@@ -20,6 +22,9 @@ Anúncio estático sai em **dois tamanhos: 1080×1080 e 1080×1920**. O 4:5 no a
    aprovação.
 2. **Os formatos de subida só existem depois de tudo aprovado.**
 3. Uma proporção por prompt; a outra sai da peça aprovada.
+4. **Anúncio com preço:** 2 provas quadradas (oferta única e combo) → restante em quadrado, tudo junto para quem
+   aprova → sim e ordem de subir → verticais conferidos valor a valor contra os quadrados → campanha nova na mesma
+   estrutura da anterior ([`04`](04-regua-de-criativo.md)).
 
 ## Readequar uma arte aprovada (quadrado para vertical e vice-versa)
 
